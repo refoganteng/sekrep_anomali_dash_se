@@ -1,0 +1,11 @@
+# Folder Sesi Browser Playwright (Sangat Rahasia!)
+playwright_profile/
+
+# Folder Hasil Scraping
+output/
+
+# File Temporary & Cache Python
+__pycache__/
+*.pyc
+.DS_Store
+cookie*.txt
